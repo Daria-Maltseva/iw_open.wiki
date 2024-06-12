@@ -65,7 +65,7 @@ Average Degree = 7.11173686
 # 2-mode факты-протокластеры (3) 
 Сеть строится на основе файла `protoclusters`, где представлены `factIDSource` (Идентификатор события) и `proto_cluster_id` (Идентификатор протокластера). Идентификаторов событий в этом файле оказалось больше, чем в файле `event_meta.csv`, поэтому мы экстрагировали информацию об ID протокластеров только для 439448 фактов. При этом оказалось, что у некоторых фактов нет информации о протокластерах. Это двумодальная сеть, где mode 1 - это события / факты, а mode 2 - протокластеры.          
 
-[Сеть]https://raw.githubusercontent.com/Daria-Maltseva/iw/main/event_to_protocluster.net?token=GHSAT0AAAAAACN37HFUHG5EHIH7EXXS7O2OZTJNY2Q) в формате Pajek.     
+[Сеть](https://raw.githubusercontent.com/Daria-Maltseva/iw/main/event_to_protocluster.net?token=GHSAT0AAAAAACN37HFUHG5EHIH7EXXS7O2OZTJNY2Q) в формате Pajek.     
 
 Информация о сети:      
 ```
