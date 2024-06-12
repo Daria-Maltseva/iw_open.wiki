@@ -91,3 +91,7 @@ Info on Multiple Relations Network 9. Simplification (NUM) of N1 (559)
 
 Можем сравнить различные сетевые характеристики.      
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/4a9c0817-1633-4894-9709-f8f7d6866f88)
+
+Также я делала сети на пересечении типов отношений:        
+![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/18f5ea09-57d3-4744-94b7-6fdd3259737c)
+
