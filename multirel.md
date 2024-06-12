@@ -96,7 +96,50 @@ Info on Multiple Relations Network 9. Simplification (NUM) of N1 (559)
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/18f5ea09-57d3-4744-94b7-6fdd3259737c)
 
 ### Сравнение сети нарушений и сети без нарушений
+Cross-intersection и Cross-difference 
+```
+Сеть Violations_all 
+Сеть No violations 
+Cross-difference 
+```
+Только те связи, которые возникают с нарушениями - ? 
+```
+==============================================================================
+84. Cross-Difference of N19 and N10 (559)
+==============================================================================
+Multiple Relations Network.
+Number of vertices (n): 559
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1             20              0
+Number of lines with value#1             53              0
+----------------------------------------------------------
+Total number of lines                    73              0
+----------------------------------------------------------
+Number of loops                           0              0
+Number of multiple lines                  0              0
+----------------------------------------------------------
 
+Density1 [loops allowed]    = 0.00023361
+Density2 [no loops allowed] = 0.00023403
+Average Degree = 0.26118068
+
+
+==============================================================================
+Info on Multiple Relations Network 84. Cross-Difference of N19 and N10 (559)
+==============================================================================
+ Relation No.         Arcs        Edges          Total   Label
+---------------------------------------------------------------
+            2           41            0             41   Low
+            3           16            0             16   Medium
+            4           16            0             16   High
+---------------------------------------------------------------
+```
+
+![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/534bb24d-a42e-4c07-8a77-2397a562132b)
+
+Дальше можно экстрагировать подгруппу с самыми большими нарушениями (high).      
 
 ## Сеть нарушений 
 ### Построение редуцированной сети 
