@@ -90,7 +90,4 @@ Info on Multiple Relations Network 9. Simplification (NUM) of N1 (559)
 В каждой из этих сетей 559 узлов.          
 
 Можем сравнить различные сетевые характеристики.      
-
-
-    
-
+![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/4a9c0817-1633-4894-9709-f8f7d6866f88)
