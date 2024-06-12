@@ -31,7 +31,7 @@ df <- open_dataset(dataset_path, schema = schema(sender_user_id = double(),
                                                  month_int = int32(),
                                                  datum = string()))
 ```
-# Описательные статистики
+# Саммари
 
 measure | count
 -- | --
