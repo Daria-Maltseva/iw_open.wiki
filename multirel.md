@@ -139,6 +139,8 @@ Info on Multiple Relations Network 84. Cross-Difference of N19 and N10 (559)
 
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/534bb24d-a42e-4c07-8a77-2397a562132b)
 
+Сохранила как `Cross-diff_violations.net`
+
 Дальше можно экстрагировать подгруппу с самыми большими нарушениями (high).      
 
 ## Сеть нарушений 
@@ -165,6 +167,7 @@ Frequency distribution of cluster values:
 
 ### Анализ редуцированной сети 
 Line cut - менее 15 связей - дает нам сеть из 114 узлов. В Pajek можно делать интересную визуализацию и смотреть на разные уровни отдельно. 
+Сохранила как `violations_all_connected_line cut.net`. 
 
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/4ac0433e-7549-4309-9ac9-689bf9207f82)
 
