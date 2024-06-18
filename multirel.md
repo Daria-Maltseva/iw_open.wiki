@@ -92,6 +92,9 @@ Info on Multiple Relations Network 9. Simplification (NUM) of N1 (559)
 Можем сравнить различные сетевые характеристики.      
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/4a9c0817-1633-4894-9709-f8f7d6866f88)
 
+Интереснее посмотреть на данные по сетям без изолянтов (когда во всех сетях не 559 узлов): 
+![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/e8aedddd-ab28-4073-8447-a78e8789e042)
+
 Также я делала сети на пересечении типов отношений:        
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/18f5ea09-57d3-4744-94b7-6fdd3259737c)
 
@@ -187,7 +190,6 @@ Remove Multiple lines [N of lines] - получилось связи в диап
 И так, если 3 (35 узлов):      
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/53cfde05-cd36-4656-843c-60a4a4365af0)
 
-
 ### Сеть с трансформацией весов связей     
 Сначала нужно придать каждой связи вес 1-2-3 исходя из ее типа, а потом уже убирать множественные связи.      
 ```
@@ -202,6 +204,10 @@ Network - Multiple Relations Network - Select Relations into 1 Network
 Пример визуализации (line cut с порогом 15). Не очень удачно, сделала нормализацию, не стала достраивать (но без нормализации связи большим весом занимают много места). 
 
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/2a09f1d4-76e4-4760-9c05-6e9aef32ec7f)
+
+**Сравнение сети с "обычными" связями и подсчитанными с учетом трансформации 1-2-3: **
+![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/1e71bcd2-6e4c-478e-9607-aa9d5c1f21cb)
+ 
 
 
 
