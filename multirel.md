@@ -205,7 +205,7 @@ Network - Multiple Relations Network - Select Relations into 1 Network
 
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/2a09f1d4-76e4-4760-9c05-6e9aef32ec7f)
 
-**Сравнение сети с "обычными" связями и подсчитанными с учетом трансформации 1-2-3: **
+**Сравнение сети с "обычными" связями и подсчитанными с учетом трансформации 1-2-3:**
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/1e71bcd2-6e4c-478e-9607-aa9d5c1f21cb)
  
 
