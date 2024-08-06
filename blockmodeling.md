@@ -48,6 +48,24 @@ Frequency distribution of cluster values:
 Получается такая дендрограмма и матрицы: 
 ![DeptDendro](https://github.com/user-attachments/assets/a95c9fa4-b969-490a-8bfb-395f0c051b72)
 ![DepMatrix](https://github.com/user-attachments/assets/52e8f5c7-5782-47d0-be94-ff5b5f1b9513)
+Если сделать разделение на три группы, то получается так: 
+```
+18. From Hierarchy H2 (94)
+==============================================================================
+Dimension: 94
+The lowest value:  1
+The highest value: 3
+
+Frequency distribution of cluster values:
+
+   Cluster      Freq     Freq%   CumFreq  CumFreq% Representative
+ ----------------------------------------------------------------
+         1        62   65.9574        62   65.9574 #4
+         2        24   25.5319        86   91.4894 #5
+         3         8    8.5106        94  100.0000 #36
+ ----------------------------------------------------------------
+       Sum        94  100.0000
+```
 ![DepMatrix2](https://github.com/user-attachments/assets/b028fbe6-befe-41fe-b8e3-2bb26b117f1c)
 
 
