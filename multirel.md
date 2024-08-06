@@ -235,7 +235,7 @@ Operations -- Network + Partition -- Shrink Network [далее ничего н�
 ![Viol_All_Shrink](https://github.com/user-attachments/assets/5eabe846-4311-4a9c-a51b-dea24cdd3776)
 
 Файл сети отношений между департаментами сохранила как `Depts.net`. 
-```
+
 ### Информация по полученной сети департаментов 
 ```
 9. Depts (94)
