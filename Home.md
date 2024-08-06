@@ -16,3 +16,4 @@ Welcome to the iw_open wiki!
 [[Темпоральные сети|temporal]]    
 
 ## Блокмоделинг
+[[Блокмоделинг|blockmodeling]]
