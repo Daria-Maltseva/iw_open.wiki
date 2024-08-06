@@ -208,7 +208,31 @@ Network - Multiple Relations Network - Select Relations into 1 Network
 **Сравнение сети с "обычными" связями и подсчитанными с учетом трансформации 1-2-3:**
 ![image](https://github.com/Daria-Maltseva/iw_open/assets/40298662/1e71bcd2-6e4c-478e-9607-aa9d5c1f21cb)
  
+## Сеть нарушений с учетом департаментов 
+### Указание информации о департаментах
+В сети `violations_all` добавляем информацию о департаментах. Мы использовали два файла - `Dep.clu` и `DepNew.clu`, с соответственно 181 и 94 департаментами. 
+```
+Делаем Line cut, Partition по degree 
+Выбираем DepNew.clu 
+Выбираем получающийся all degree partition 
+Partitions -- Extract SubPartition [1-*]
+Визуализируем сеть и partition 
+```
+Картина по Line Cut 15 (114 узлов) по DepNew.clu 
+![Violations_Cut15_dept](https://github.com/user-attachments/assets/8f54b6be-8845-415a-bb6a-eedc405725a1)    
+По сравнению с первым файлом, департаментов в сети стало меньше - 46 против 62. 
 
+### Сокращение сети до департаментов 
+Мы можем сократить сеть до уровня департаментов (конденсация, shrinking) 
+```
+Operations -- Network + Partition -- Shrink Network [далее ничего не меняем] 
+```
+Визуализировала сеть `violations_all` (Line cut 15 (114 узлов)) - 46 департаментов: 
+![Viol_Shrink](https://github.com/user-attachments/assets/52be296d-4a1f-4667-9c7b-c4fc078df217)
+
+Визуализировала сеть `violations_all` (полная) - 94 департамента:     
+Картинку лучше смотреть в браузере по разным слоям (типам нарушений)    
+![Viol_All_Shrink](https://github.com/user-attachments/assets/5eabe846-4311-4a9c-a51b-dea24cdd3776)
 
 
 
