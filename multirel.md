@@ -234,6 +234,25 @@ Operations -- Network + Partition -- Shrink Network [далее ничего н�
 Картинку лучше смотреть в браузере по разным слоям (типам нарушений)    
 ![Viol_All_Shrink](https://github.com/user-attachments/assets/5eabe846-4311-4a9c-a51b-dea24cdd3776)
 
+Файл сети отношений между департаментами сохранила как `Depts.net`. 
+```
+9. Depts (94)
+==============================================================================
+Multiple Relations Network.
+Number of vertices (n): 94
+----------------------------------------------------------
+                                       Arcs          Edges
+----------------------------------------------------------
+Number of lines with value=1             57              0
+Number of lines with value#1            612              0
+----------------------------------------------------------
+Total number of lines                   669              0
+----------------------------------------------------------
+Number of loops                          60              0
+Number of multiple lines                173              0
+----------------------------------------------------------
 
-
+Density [loops allowed] = 0.07571299
+Average Degree = 14.23404255
+```
 
